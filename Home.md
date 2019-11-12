@@ -1,5 +1,6 @@
 # *The Open-Source MPI Project*
 *This is the OS-MPI project main page-- for a specific project page, either navigate thorugh the links in the sidebar or the embedded hyperlinks.*
+
 *For an explanation on navigating this site, view the "Navigation" page [Here](Navigation)*
 
 
