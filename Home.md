@@ -6,12 +6,12 @@ Welcome to 'The Open-Source MPI'(OS-MPI) project administered by the Magnetic Re
 
 The projects which are listed (so far) are:
 
-* [**Small-bore Imager**](https://github.com/OS-MPI/Small_Bore_Imager/Wiki)
+* [**Small-bore Imager**](https://github.com/OS-MPI/Small-Bore-Imager/wiki)
 
     The Small-Bore Imager project is a scanner designed around the primary purpose of pre-clinical functional neuroimaging as well as breast cancer margin detection. The system employs a "Field-Free Line (FFL)" encoding scheme and has a free bore diameter of 50 mm to fit a rat head.
 	
 
-* [**Magnetic Particle Spectroscopy**](https://github.com/OS-MPI/MPS/Wiki)
+* [**Magnetic Particle Spectroscopy**](https://github.com/OS-MPI/MPS/wiki)
 
     The MPS system was designed as a cheap, convenient method of characterizing particles for general lab use and reconstruction of images. This project is currently under construction, it will be updated as designs are finished and more results are acquired, but as of now, the system is functioning well in magnetometry mode. 
 
