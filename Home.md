@@ -15,7 +15,7 @@ The projects which are listed (so far) are:
 
     The MPS system was designed as a cheap, convenient method of characterizing particles for general lab use and reconstruction of images. This project is currently under construction, it will be updated as designs are finished and more results are acquired, but as of now, the system is functioning well in magnetometry mode. 
 
-* [**Magnet Winding Jig**](https://github.com/OS-MPI/Winding_Jig/Wiki)
+* [**Magnet Winding Jig**](https://github.com/OS-MPI/Winding-Jig/Wiki)
 
     The Winding Jig was essential for the construction of the large shift coils of the small-bore imager as well as the shift coils for a human-scale imager which we are actively developing (see E Mason et al, IJMPI 2017 for a discussion on that design).
 
