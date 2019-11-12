@@ -17,7 +17,7 @@ The projects which are listed (so far) are:
 
 * [**Magnet Winding Jig**](https://github.com/OS-MPI/Winding-Jig/wiki)
 
-    The Winding Jig was essential for the construction of the large shift coils of the small-bore imager as well as the shift coils for a human-scale imager which we are actively developing (see E Mason et al, IJMPI 2017 for a discussion on that design).
+    The Winding Jig was essential for the construction of the large shift coils of the small-bore imager as well as the shift coils for a human-scale imager which we are actively developing (see E Mason et al, IJMPI 2017 [Here](https://www.journal.iwmpi.org/index.php/iwmpi/article/view/106/67) for a discussion on that design).
 
 
 These pages are being continually updated as our designs evolve with the rapidly developing field and for the most part what is published is what is currently implemented. In certain cases, we present designs that we have not yet fully implemented as the information may still be useful to others. In these cases, we will be explicit about what hasn't been experimentally validated. 
