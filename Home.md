@@ -1,18 +1,21 @@
 # *The Open-Source MPI Project*
+*This is the OS-MPI project main page-- for a specific project page, either navigate thorugh the links in the sidebar or the embedded hyperlinks. For an explanation on navigating this site, view the "Navigation" page [Here](Navigation)*
+
+
 Welcome to 'The Open-Source MPI'(OS-MPI) project administered by the Magnetic Resonance Physics and Instrumentation Group’s Magnetic Particle Imaging (MPI) team. Within this website are descriptions of many of the MPI systems developed by our team and accompanying discussion on the rationale for the design each project. The motivation for building an open-source platform is that we believe the most efficient way for the modality to develop is by freely sharing information and lowering the threshold for new investigators to enter the field by sharing imager designs. We have benefited from the support of other groups and hope this will aide other new (or established) labs. In the spirit of the project we encourage groups to reach out to the primary authors of this site with contributions, critiques, and any questions.
 
 The projects which are listed (so far) are:
 
-* [**Small-bore Imager**](Small_Bore_Imager)
+* [**Small-bore Imager**](https://github.com/OS-MPI/Small_Bore_Imager/Wiki)
 
     The Small-Bore Imager project is a scanner designed around the primary purpose of pre-clinical functional neuroimaging as well as breast cancer margin detection. The system employs a "Field-Free Line (FFL)" encoding scheme and has a free bore diameter of 50 mm to fit a rat head.
 	
 
-* [**Magnetic Particle Spectroscopy**](Magnetic_Particle_Spectroscopy)
+* [**Magnetic Particle Spectroscopy**](https://github.com/OS-MPI/MPS/Wiki)
 
     The MPS system was designed as a cheap, convenient method of characterizing particles for general lab use and reconstruction of images. This project is currently under construction, it will be updated as designs are finished and more results are acquired, but as of now, the system is functioning well in magnetometry mode. 
 
-* [**Magnet Winding Jig**](Magnet_Winding_Jig)
+* [**Magnet Winding Jig**](https://github.com/OS-MPI/Winding_Jig/Wiki)
 
     The Winding Jig was essential for the construction of the large shift coils of the small-bore imager as well as the shift coils for a human-scale imager which we are actively developing (see E Mason et al, IJMPI 2017 for a discussion on that design).
 
