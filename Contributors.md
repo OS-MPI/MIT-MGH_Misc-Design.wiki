@@ -12,6 +12,8 @@ Konstantin Herb, Ph.D. Student, ETH Zurich, Department of Physics
 
 Monika Śliwiak, M.S.
 
+Katrin Brandt, B.S. University of Lübeck, Lübeck, Germany
+
 ## Contact
 With questions, concerns, or comments, please contact Eli Mattingly at ematting@mit.edu
 
