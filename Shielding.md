@@ -6,8 +6,8 @@ _**This page is under development. In the meantime, there is a good list of reso
 
 --------
 ## Literature
-     * Electromagnetic Shielding, Salvadore Celozzi et al., IEEE Press, 2008
-     * Grounds for Grounding, Elya B. Joffe & Kia-Sang Lock, IEEE Press, 2010
-     * ELF Shielding of finite-size finite-thickness screens against magnetic fields, R. Araneo et al., 2018
-     * Geometrical Aspects of Magnetic Shielding at Extremely Low Frequencies, L. Hasselgren & J. Luomi, 1995
-     * Electromagnetic Shielding, D. Fugate & F. Young, Encyclopedia of Electronics & Electrical Engineering, p.125-133
+     Electromagnetic Shielding, Salvadore Celozzi et al., IEEE Press, 2008
+     Grounds for Grounding, Elya B. Joffe & Kia-Sang Lock, IEEE Press, 2010
+     ELF Shielding of finite-size finite-thickness screens against magnetic fields, R. Araneo et al., 2018
+     Geometrical Aspects of Magnetic Shielding at Extremely Low Frequencies, L. Hasselgren & J. Luomi, 1995
+     Electromagnetic Shielding, D. Fugate & F. Young, Encyclopedia of Electronics & Electrical Engineering, p.125-133
