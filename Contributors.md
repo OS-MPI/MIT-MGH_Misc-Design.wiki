@@ -17,3 +17,5 @@ Katrin Brandt, B.S. University of Lübeck, Lübeck, Germany
 ## Contact
 With questions, concerns, or comments, please contact Eli Mattingly at ematting@mit.edu
 
+## Interested in joining us?
+We are looking for qualified post-docs, graduate students, or summer undergraduate students to join our team. If interested please reach out directly to Professor Wald at LWald@mgh.harvard.edu.
