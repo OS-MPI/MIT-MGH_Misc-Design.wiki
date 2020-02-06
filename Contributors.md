@@ -4,13 +4,13 @@ Lawrence L. Wald, Ph.D. Principle Investigator, Professor of Radiology, Harvard 
 
 Clarissa Z. Cooley, Ph.D. Instructor of Radiology, Harvard Medical School
 
-Erica E. Mason, Ph.D. Candidate, MIT-Harvard Medical School, Medical Engineering and Medical Physics
+Erica E. Mason, Ph.D., Post-doctoral researcher, Martinos Center for Biomedical Imaging, Massachusetts General Hospital
 
 Eli Mattingly, Ph.D. Student, MIT-Harvard Medical School, Medical Engineering and Medical Physics
 
 Konstantin Herb, Ph.D. Student, ETH Zurich, Department of Physics
 
-Monika Śliwiak, M.S.
+Monika Śliwiak, M.S., Martinos Center for Biomedical Imaging, Massachusetts General Hospital
 
 Katrin Brandt, B.S. University of Lübeck, Lübeck, Germany
 
